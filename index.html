@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diffy</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><span class="dot"></span>Diffy</div>
+<nav><button class="tab on" data-v="split">Side by side</button><button class="tab" data-v="patch">Patch</button><button class="tab" data-v="merge">Merge</button></nav>
+<div class="r"><select id="ex"></select><label class="chk"><input type="checkbox" id="ic">ignore case</label><label class="chk"><input type="checkbox" id="is">ignore spaces</label><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main>
+<section class="inputs"><div class="pane"><h2>Original</h2><textarea id="a" spellcheck="false"></textarea></div><div class="pane"><h2>Changed</h2><textarea id="b" spellcheck="false"></textarea></div></section>
+<section class="out card"><div class="kp"><span class="pl" id="kadd">+0</span><span class="mi" id="kdel">-0</span><span id="ksame" class="mu">0 unchanged</span></div><div id="view"></div></section>
+</main>
+<script type="module" src="app.js"></script></body></html>

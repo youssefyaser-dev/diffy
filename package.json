@@ -1,0 +1,1 @@
+{ "name": "diffy", "version": "1.0.0", "description": "Text diff, patch and three-way merge library with a side-by-side viewer.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8710" }, "license": "MIT" }
